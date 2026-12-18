@@ -1,0 +1,139 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>Game Elements | You Just Got Mined</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="A guide to Minesweeper cells, clues, flags, and the three You Just Got Mined versions." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload game-site guide-page elements-page">
+		<div id="page-wrapper">
+			<header id="header">
+				<h1><a href="index.html">You Just Got Mined</a></h1>
+				<nav class="site-nav">
+					<a href="index.html">Home</a>
+					<a href="generic.html">How to play</a>
+					<a class="project-nav-link" href="production-line.html">Production Line</a>
+					<a href="#menu">Menu</a>
+				</nav>
+			</header>
+
+			<nav id="menu">
+				<div class="inner">
+					<h2>Navigate</h2>
+					<ul class="links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="generic.html">How to play</a></li>
+						<li><a href="elements.html">Game elements</a></li>
+						<li><a href="production-line.html">Production Line</a></li>
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+			<section id="wrapper">
+				<header>
+					<div class="inner page-hero">
+						<p class="eyebrow">Field manual · 02</p>
+						<h2>Inside the minefield</h2>
+						<p>Every number is a clue. Every flag is a decision. Learn to read the board and see exactly what changes in each version.</p>
+					</div>
+				</header>
+				<div class="wrapper">
+					<div class="inner page-content">
+						<div class="board-overview">
+							<div class="board-copy">
+								<p class="eyebrow">Board briefing</p>
+								<h3>A small grid. A big decision.</h3>
+								<p>The field is a 10 × 10 grid with 10 randomly placed mines. Digging safe cells reveals clues; uncover all 90 safe cells to win.</p>
+								<div class="board-stats">
+									<div><strong>100</strong><span>total cells</span></div>
+									<div><strong>10</strong><span>hidden mines</span></div>
+									<div><strong>90</strong><span>safe cells</span></div>
+								</div>
+							</div>
+							<div class="board-demo-wrap">
+								<div class="board-demo-label"><span>Sample field</span><span class="live-dot">● SAFE ZONE</span></div>
+								<div class="board-demo" role="img" aria-label="Illustrative five by five Minesweeper board showing covered tiles, numbered clues, one mine, and a flag">
+									<span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-closed"></span>
+									<span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-closed"></span>
+									<span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-open number-one">1</span><span class="tile tile-flag" aria-hidden="true">⚑</span><span class="tile tile-open number-one">1</span>
+									<span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-open number-one">1</span><span class="tile tile-open tile-mine" aria-label="mine">✹</span><span class="tile tile-open number-one">1</span>
+									<span class="tile tile-closed"></span><span class="tile tile-closed"></span><span class="tile tile-open number-one">1</span><span class="tile tile-open number-one">1</span><span class="tile tile-open number-one">1</span>
+								</div>
+								<p class="board-caption">Illustration only — each new game randomizes mine locations.</p>
+							</div>
+						</div>
+
+						<h3 class="major">Decode each tile</h3>
+						<p class="section-lead">Numbers count mines in the eight surrounding cells—including diagonals. A blank tile means its neighbors are clear.</p>
+						<div class="table-wrapper">
+							<table>
+								<thead>
+									<tr><th>Element</th><th>Meaning</th><th>Game behavior</th></tr>
+								</thead>
+								<tbody>
+									<tr><td><span class="icon solid fa-square" aria-hidden="true"></span> Covered cell</td><td>Unexplored tile</td><td>Left-click to dig; right-click to flag.</td></tr>
+									<tr><td><span class="icon solid fa-hashtag" aria-hidden="true"></span> Number</td><td>Nearby mine count</td><td>Counts mines in the surrounding eight cells.</td></tr>
+									<tr><td><span class="icon solid fa-flag" aria-hidden="true"></span> Flag</td><td>Your mine marker</td><td>Toggle it on a covered cell with right-click.</td></tr>
+									<tr><td><span class="icon solid fa-bomb" aria-hidden="true"></span> Mine</td><td>Danger tile</td><td>Digging one ends the game.</td></tr>
+								</tbody>
+							</table>
+						</div>
+
+						<h3 class="major">Three ways to remix the game</h3>
+						<p class="section-lead">Each version changes one thing, keeping the familiar Minesweeper rules intact.</p>
+						<div class="version-grid">
+							<article id="version-1" class="version-card version-speed">
+								<div class="version-topline"><span>01 / FEEL</span><span class="version-icon icon solid fa-bolt" aria-hidden="true"></span></div>
+								<h4>Double-time reveal</h4>
+								<p>Add a safe-cell reveal effect and make it run at 2× its baseline speed. The supplied Pygame script currently reveals cells instantly, so this is a variation specification—not an animation already in the script.</p>
+								<span class="version-tag">2× reveal speed</span>
+							</article>
+							<article id="version-2" class="version-card version-color">
+								<div class="version-topline"><span>02 / COLOR</span><span class="version-icon icon solid fa-flag" aria-hidden="true"></span></div>
+								<h4>Cyan flag markers</h4>
+								<p>Switch the flag from amber to bright cyan so your marked suspicions stand apart from the red mine tiles and muted covered cells.</p>
+								<span class="version-tag"><span class="color-chip"></span> Amber → Cyan</span>
+							</article>
+							<article id="version-3" class="version-card version-year">
+								<div class="version-topline"><span>03 / EDITION</span><span class="version-icon icon solid fa-calendar" aria-hidden="true"></span></div>
+								<h4>The 2026 edition</h4>
+								<p>Add “2026 Edition” to the landing page. A small release detail that leaves the board, controls, and classic rules untouched.</p>
+								<span class="version-tag">EST. 2026</span>
+							</article>
+						</div>
+
+						<div class="guide-callout">
+							<span class="icon solid fa-lightbulb" aria-hidden="true"></span>
+							<div><h3>Quick strategy tip</h3><p>When a number touches exactly as many covered cells as its value, those cells must all be mines. Mark them, then use neighboring numbers to find the next safe move.</p></div>
+						</div>
+						<div class="page-cta">
+							<div><h3>Ready for your first dig?</h3><p>Review the controls, then head back to the home page for the full version overview.</p></div>
+							<a href="generic.html" class="button primary">Learn the controls</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="footer">
+				<div class="inner">
+					<h2 class="major">You Just Got Mined</h2>
+					<p>Classic Minesweeper rules, with three small variations to make the game your own.</p>
+					<ul class="copyright">
+						<li>&copy; You Just Got Mined</li>
+						<li>2026 Edition</li>
+					</ul>
+				</div>
+			</section>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

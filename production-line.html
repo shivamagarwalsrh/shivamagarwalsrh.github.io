@@ -1,0 +1,182 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>Production Line | Project Showcase</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Explore the Ember Works lighter production-line simulation, MES work orders, and Grafana monitoring dashboard." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload game-site production-page">
+		<div id="page-wrapper">
+			<header id="header">
+				<h1><a href="index.html">Project Portfolio</a></h1>
+				<nav class="site-nav">
+					<a href="index.html">Minesweeper</a>
+					<a class="project-nav-link" href="production-line.html" aria-current="page">Production Line</a>
+					<a href="#menu">Menu</a>
+				</nav>
+			</header>
+
+			<nav id="menu">
+				<div class="inner">
+					<h2>Explore</h2>
+					<ul class="links">
+						<li><a href="index.html">Minesweeper home</a></li>
+						<li><a href="generic.html">Minesweeper how to play</a></li>
+						<li><a href="elements.html">Minesweeper game guide</a></li>
+						<li><a href="production-line.html">Production Line project</a></li>
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+			<section id="banner" class="production-hero">
+				<div class="inner">
+					<p class="eyebrow">Project showcase · Python simulation</p>
+					<h2>Ember Works</h2>
+					<p class="production-subtitle">Lighter Production Line</p>
+					<p class="hero-copy">A desktop operator interface and production simulation, extended with work orders, quality traceability, and a live monitoring dashboard.</p>
+					<div class="project-tags" aria-label="Project technologies">
+						<span>Python</span><span>Tkinter HMI</span><span>InfluxDB</span><span>Grafana</span><span>Docker Compose</span>
+					</div>
+					<ul class="actions">
+						<li><a href="#dashboard" class="button primary">Explore dashboard</a></li>
+						<li><a href="https://github.com/shivamagarwalsrh/lighter-production-line" class="button" target="_blank" rel="noopener noreferrer">View source on GitHub</a></li>
+					</ul>
+				</div>
+			</section>
+
+			<section id="wrapper">
+				<div class="wrapper">
+					<div class="inner production-content">
+						<div class="project-intro">
+							<div>
+								<p class="eyebrow">The project</p>
+								<h3 class="major">From simulated workcells to production insight</h3>
+								<p>This project models a small consumer-lighter assembly line as a classroom simulation. Four abstract subassemblies—shell, fuel chamber, valve, and ignition module—are formed and checked before assembly. Finished units pass a final inspection before packaging and dispatch.</p>
+								<p>The operator HMI provides line controls and live status. Optional telemetry sends production and quality metrics to InfluxDB, where Grafana presents the line’s progress and checkpoints.</p>
+							</div>
+							<aside class="project-note">
+								<span class="icon solid fa-info-circle" aria-hidden="true"></span>
+								<p><strong>Simulation scope</strong><br />This is an educational software simulation. It does not model fuel handling or real manufacturing process parameters.</p>
+							</aside>
+						</div>
+
+						<h3 class="major">What it demonstrates</h3>
+						<div class="production-feature-grid">
+							<article>
+								<span class="icon solid fa-cogs" aria-hidden="true"></span>
+								<h4>Production flow</h4>
+								<p>Four component streams converge at assembly, followed by final quality checks, packaging, and shipped-unit tracking.</p>
+							</article>
+							<article>
+								<span class="icon solid fa-desktop" aria-hidden="true"></span>
+								<h4>Operator HMI</h4>
+								<p>Start, stop, and reset controls accompany live counters, current line state, workcell status, and a rejection log.</p>
+							</article>
+							<article>
+								<span class="icon solid fa-clipboard-check" aria-hidden="true"></span>
+								<h4>Quality & traceability</h4>
+								<p>Inspection checkpoints record rejects and reasons. The MES edition adds work-order progress, component variants, genealogy, and PDF reports.</p>
+							</article>
+							<article>
+								<span class="icon solid fa-chart-line" aria-hidden="true"></span>
+								<h4>Live observability</h4>
+								<p>Optional InfluxDB telemetry feeds Grafana panels for shipping, component formation, rejects, safety pass rate, and machine state.</p>
+							</article>
+						</div>
+
+						<section id="dashboard" class="dashboard-section">
+							<p class="eyebrow">Monitoring · Grafana</p>
+							<h3 class="major">A window into the line</h3>
+							<p class="section-lead">These supplied dashboard captures show example time-series from a running simulation: output trends, component formation, inspection rejects, final pass rate, assembly flow, and line state.</p>
+							<div class="dashboard-gallery">
+								<figure class="dashboard-shot dashboard-shot-wide">
+									<img src="images/production-line/shipped-lighters.png" alt="Grafana time series showing cumulative shipped lighters increasing over time" loading="lazy" />
+									<figcaption><strong>Shipped lighters</strong><span>Tracks accepted units dispatched by the line.</span></figcaption>
+								</figure>
+								<figure class="dashboard-shot">
+									<img src="images/production-line/components-formed.png" alt="Grafana chart comparing cumulative formation of chamber, ignition, shell, and valve components" loading="lazy" />
+									<figcaption><strong>Components formed by type</strong><span>Compares output across the four component streams.</span></figcaption>
+								</figure>
+								<figure class="dashboard-shot">
+									<img src="images/production-line/quality-rejects.png" alt="Grafana stepped time series of quality rejects at component and safety checkpoints" loading="lazy" />
+									<figcaption><strong>Quality rejects</strong><span>Shows where inspection rejects are recorded.</span></figcaption>
+								</figure>
+								<figure class="dashboard-shot">
+									<img src="images/production-line/safety-pass-rate.png" alt="Grafana time series showing the final safety pass rate" loading="lazy" />
+									<figcaption><strong>Final safety pass rate</strong><span>Displays the simulation’s final inspection pass metric.</span></figcaption>
+								</figure>
+								<figure class="dashboard-shot">
+									<img src="images/production-line/components-total.png" alt="Grafana time series showing total components formed over time" loading="lazy" />
+									<figcaption><strong>Total components formed</strong><span>Summarizes component production across the line.</span></figcaption>
+								</figure>
+								<figure class="dashboard-shot">
+									<img src="images/production-line/assembly-packaging.png" alt="Grafana chart comparing assembly attempts with packaged lighter output" loading="lazy" />
+									<figcaption><strong>Assembly & packaging</strong><span>Compares assembly flow with packaged output.</span></figcaption>
+								</figure>
+								<figure class="dashboard-shot dashboard-shot-wide">
+									<img src="images/production-line/line-state.png" alt="Grafana state timeline showing the production line running" loading="lazy" />
+									<figcaption><strong>Production line state</strong><span>Provides a quick view of whether the simulation is running.</span></figcaption>
+								</figure>
+							</div>
+						</section>
+
+						<h3 class="major">Project editions</h3>
+						<p class="section-lead">The supplied archives show the project growing from a standalone simulator into a traceable MES and a containerized monitoring stack.</p>
+						<div class="edition-grid">
+							<article>
+								<span class="edition-index">01</span>
+								<p class="eyebrow">Core simulation</p>
+								<h4>Production line & HMI</h4>
+								<p>The foundation: abstract component workcells, quality gates, packaging, operator controls, and optional telemetry.</p>
+							</article>
+							<article>
+								<span class="edition-index">02</span>
+								<p class="eyebrow">MES expansion</p>
+								<h4>Work orders & genealogy</h4>
+								<p>Adds a multi-order queue, component variant selection, production traceability, saved recipes, and downloadable reports.</p>
+							</article>
+							<article>
+								<span class="edition-index">03</span>
+								<p class="eyebrow">E10 deployment</p>
+								<h4>Docker & Grafana</h4>
+								<p>Adds a Compose-based simulation, InfluxDB and Grafana services, provisioned data source, and an eight-panel dashboard.</p>
+							</article>
+						</div>
+
+						<div class="project-cta">
+							<div>
+								<h3>Explore the project source</h3>
+								<p>See the code, setup notes, and project editions in the GitHub repository.</p>
+							</div>
+							<a href="https://github.com/shivamagarwalsrh/lighter-production-line" class="button primary" target="_blank" rel="noopener noreferrer">Open GitHub repository</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="footer">
+				<div class="inner">
+					<h2 class="major">More projects</h2>
+					<p>Return to the portfolio home page to explore You Just Got Mined.</p>
+					<ul class="actions">
+						<li><a href="index.html" class="button primary">Back to Minesweeper</a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; Project Portfolio</li>
+						<li><a href="https://github.com/shivamagarwalsrh/lighter-production-line" target="_blank" rel="noopener noreferrer">Ember Works on GitHub</a></li>
+					</ul>
+				</div>
+			</section>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

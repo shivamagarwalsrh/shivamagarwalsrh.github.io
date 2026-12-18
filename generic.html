@@ -1,0 +1,114 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<head>
+		<title>How to Play | You Just Got Mined</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Learn the Minesweeper rules, controls, and Version 1 faster-reveal variation." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload game-site guide-page">
+		<div id="page-wrapper">
+			<header id="header">
+				<h1><a href="index.html">You Just Got Mined</a></h1>
+				<nav class="site-nav">
+					<a href="index.html">Home</a>
+					<a href="elements.html">Game guide</a>
+					<a class="project-nav-link" href="production-line.html">Production Line</a>
+					<a href="#menu">Menu</a>
+				</nav>
+			</header>
+
+			<nav id="menu">
+				<div class="inner">
+					<h2>Navigate</h2>
+					<ul class="links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="generic.html">How to play</a></li>
+						<li><a href="elements.html">Game elements</a></li>
+						<li><a href="production-line.html">Production Line</a></li>
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+			<section id="wrapper">
+				<header>
+					<div class="inner page-hero">
+						<p class="eyebrow">Field manual · 01</p>
+						<h2>How to play</h2>
+						<p>Use the clues to uncover every safe tile without setting off a mine. This quick guide covers your goal, controls, and a few practical tactics.</p>
+					</div>
+				</header>
+				<div class="wrapper">
+					<div class="inner page-content">
+						<div class="guide-callout">
+							<span class="icon solid fa-crosshairs" aria-hidden="true"></span>
+							<div><h3>Your mission</h3><p>Reveal all 90 safe cells. The round ends if you uncover a mine; flags help you mark likely danger but are not required to win.</p></div>
+						</div>
+						<h3 class="major">Read the clues</h3>
+						<p>The board has 100 covered cells and 10 hidden mines. Open safe cells until all 90 non-mine cells are revealed. Numbers show how many mines touch that cell, including diagonals. A blank cell has no neighboring mines and automatically opens its nearby cells to help you explore.</p>
+
+						<h3 class="major">Controls at a glance</h3>
+						<div class="table-wrapper">
+							<table>
+								<thead>
+									<tr><th>Action</th><th>Control</th><th>What happens</th></tr>
+								</thead>
+								<tbody>
+									<tr><td>Dig a cell</td><td>Left-click</td><td>Reveal a cell. Digging a mine ends the round.</td></tr>
+									<tr><td>Mark a suspected mine</td><td>Right-click</td><td>Place or remove a flag on a covered cell.</td></tr>
+									<tr><td>Start a new board</td><td>Press R</td><td>Reset the game with a freshly placed set of mines.</td></tr>
+								</tbody>
+							</table>
+						</div>
+
+						<h3 class="major">A smarter way to play</h3>
+						<div class="tip-grid">
+							<article><span class="tip-number">01</span><h4>Count all eight neighbors</h4><p>Diagonal cells count too. Check every tile touching a number, including the corners.</p></article>
+							<article><span class="tip-number">02</span><h4>Mark what you know</h4><p>Right-click to flag a suspected mine. This helps track danger, but a flag is only your note—not a guarantee.</p></article>
+							<article><span class="tip-number">03</span><h4>Use blank spaces</h4><p>A revealed zero means its neighboring cells are safe. The game opens these connected areas automatically.</p></article>
+						</div>
+
+						<h3 class="major">Three versions</h3>
+						<section id="version-1">
+							<h4>Version 1 — 2× faster cell reveal</h4>
+							<p>This variation adds a safe-cell reveal effect and runs it at twice its baseline speed. The supplied Pygame script reveals cells immediately, so this describes the requested variation rather than an animation already implemented in that script.</p>
+						</section>
+						<section>
+							<h4>Version 2 — cyan flags</h4>
+							<p>Flags change from amber to bright cyan, giving the marker a distinct color against the gray covered tiles and red mines. See the <a href="elements.html#version-2">game elements page</a> for the palette.</p>
+						</section>
+						<section>
+							<h4>Version 3 — 2026 edition</h4>
+							<p>The landing page is labeled as the 2026 edition. Gameplay remains the same; visit <a href="index.html">the home page</a> to see the year.</p>
+						</section>
+
+						<ul class="actions">
+							<li><a href="elements.html" class="button primary">Explore game elements</a></li>
+							<li><a href="index.html#versions" class="button">Back to all versions</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<section id="footer">
+				<div class="inner">
+					<h2 class="major">Keep your eyes on the numbers</h2>
+					<p>Every clue narrows down where the danger could be. Take your time, and flag carefully.</p>
+					<ul class="copyright">
+						<li>&copy; You Just Got Mined</li>
+						<li><a href="index.html">2026 Edition</a></li>
+					</ul>
+				</div>
+			</section>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>
